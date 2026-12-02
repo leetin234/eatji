@@ -1,0 +1,43 @@
+:root {
+  --ink: #191b1e;
+  --sub: #5b6068;
+  --mute: #8b9097;
+  --dim: #a4a8ae;
+  --bg: #f3f4f5;
+  --card: #ffffff;
+  --fill: #f1f2f4;
+  --fill-soft: #f7f8f9;
+  --line: #ecedef;
+  --red: #c2402e;
+  --red-tint: #fdecea;
+  --red-ring: #f4c7bf;
+  --green: #1f7a4a;
+  --green-tint: #e8f5ee;
+  --chg: #7a4e00;
+  --chg-tag: #ffe9c2;
+  --chg-row: #fff7e6;
+  --lock-row: #f5f6f7;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Pretendard, 'Apple SD Gothic Neo', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.01em;
+}
+
+a { color: var(--red); text-decoration: none; }
+a:hover { color: #a1311f; }
+input, button { font-family: inherit; letter-spacing: inherit; }
+button:disabled { cursor: default !important; }
+
+@keyframes hb-pulse { 0%, 100% { opacity: .25 } 50% { opacity: 1 } }
+@keyframes hb-in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
